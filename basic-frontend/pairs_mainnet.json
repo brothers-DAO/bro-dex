@@ -7,7 +7,7 @@
     "quote_module":"coin",
     "base":"$BRO",
     "base_module":"n_582fed11af00dc626812cd7890bb88e72067f28c.bro",
-    "orderbook_precision":"10.0",
+    "orderbook_precision":"1000.0",
     "quote_decimals":1,
     "quote_decimals_details":6,
     "base_decimals":4,
@@ -17,11 +17,27 @@
   },
 
   {
-    "name":"BRO-zUSD-M",
-    "code": "BRO-zUSD",
-    "display_name":"BRO/zUSD",
-    "quote":"zUSD",
-    "quote_module":"n_b742b4e9c600892af545afb408326e82a6c0c6ed.zUSD",
+    "name":"KDA-kbUSDC-M",
+    "code": "KDA-kbUSDC",
+    "display_name":"KDA/USDC",
+    "quote":"kbUSDC",
+    "quote_module":"n_e595727b657fbbb3b8e362a05a7bb8d12865c1ff.kb-USDC",
+    "base":"KDA",
+    "base_module":"coin",
+    "orderbook_precision":"0.0001",
+    "quote_decimals":4,
+    "quote_decimals_details":7,
+    "base_decimals":4,
+    "base_decimals_details":7,
+    "coming":false
+  },
+
+  {
+    "name":"BRO-kbUSDC-M",
+    "code": "BRO-kbUSDC",
+    "display_name":"BRO/USDC",
+    "quote":"kbUSDC",
+    "quote_module":"n_e595727b657fbbb3b8e362a05a7bb8d12865c1ff.kb-USDC",
     "base":"$BRO",
     "base_module":"n_582fed11af00dc626812cd7890bb88e72067f28c.bro",
     "orderbook_precision":"10.0",
@@ -46,21 +62,5 @@
     "base_decimals":4,
     "base_decimals_details":7,
     "coming":false
-  },
-
-  {
-    "name":"KDA-zUSD-M",
-    "code": "KDA-zUSD",
-    "display_name":"KDA/zUSD",
-    "quote":"zUSD",
-    "quote_module":"n_b742b4e9c600892af545afb408326e82a6c0c6ed.zUSD",
-    "base":"KDA",
-    "base_module":"coin",
-    "orderbook_precision":"10.0",
-    "quote_decimals":4,
-    "quote_decimals_details":7,
-    "base_decimals":4,
-    "base_decimals_details":7,
-    "coming":true
   }
 ]
